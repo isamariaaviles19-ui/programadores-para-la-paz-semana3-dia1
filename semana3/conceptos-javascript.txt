@@ -1,47 +1,47 @@
 Conceptos básicos de JavaScript – Semana 3 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Maria Isabel Castro Aviles 
+Fecha:5 de mayo del 2026
+Nombre de la rama:Maria_Isabel_Castro
 
 Responde con tus propias palabras.
 
 1. ¿Qué es JavaScript?
 
-Respuesta:
+Respuesta:Es un lenguaje que se usa en la programacion para interactuar a sitios web y crear aplicaciones.
 
 2. ¿Qué permite hacer Node.js en esta clase?
 
-Respuesta:
+Respuesta:Permite ejecuatr el codigo JavaScript directamente en nuestra computadora, fuera del navegador web.
 
 3. ¿Qué hace el comando node algoritmo-verificacion.js?
 
-Respuesta:
+Respuesta:Indica a Node.js que ejecute el código JavaScript contenido en el archivo algoritmo-verificacion.js.
 
 4. ¿Qué es una variable?
 
-Respuesta:
+Respuesta:Un espacio con nombre en la memoria que almacena un valor, el cual puede cambiar.
 
 5. ¿Para qué se usa const?
 
-Respuesta:
+Respuesta:Declarar variables cuyo valor no cambiará después de ser asignado
 
 6. ¿Para qué se usa let?
 
-Respuesta:
+Respuesta:Para declarar variables cuyo valor puede ser reasignado (cambiado) durante el programa.
 
 7. ¿Qué significa if?
 
-Respuesta:
+Respuesta: "Si"; permite ejecutar un bloque de código solo si una condición es verdadera.
 
 8. ¿Qué significa else?
 
-Respuesta:
+Respuesta:"Sino"; ejecuta un bloque de código si la condición del if es falsa.
 
 9. ¿Por qué una decisión en programación se parece a una decisión responsable en internet?
 
-Respuesta:
+Respuesta:Ambas evalúan condiciones (if/else) para decidir el mejor curso de acción, como verificar información antes de compartirla.
 
 10. ¿Cómo se relaciona este ejercicio con la verificación de información?
 
-Respuesta:
+Respuesta:Simula la lógica de decidir si compartir información basándose en si una "verificación" (representada por una variable booleana) es verdadera o falsa.
